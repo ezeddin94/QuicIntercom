@@ -1,0 +1,23 @@
+## .NET build output
+bin/
+obj/
+*.user
+*.suo
+
+## Visual Studio / IDEs
+.vs/
+.vscode/
+.idea/
+
+## Certificates and keys: never commit these
+*.pfx
+*.p12
+*.key
+*.pem
+
+## Backup of the original version (local only)
+_backup_original/
+
+## OS
+Thumbs.db
+.DS_Store
